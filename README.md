@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Elmir 👋
 
-<!--
-**cybr2026-project/cybr2026-project** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SOC / Blue Team** · SIEM Detection Engineering · Detection-as-Code
 
-Here are some ideas to get you started:
+I build and maintain detection rules for **Splunk Enterprise** and **IBM QRadar** as part of the
+**MilliSec Blue Team** project. All rules live in Git and are deployed to the SIEMs automatically
+through their REST APIs with GitHub Actions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔍 What I work on
+- **Detection engineering** — behavioural web-attack detections (Splunk) and Windows / Active Directory detections (QRadar), mapped to **MITRE ATT&CK**
+- **Detection-as-Code** — rules as YAML, CI/CD deployment, version control, drift protection
+- **Attack simulation** — validating every rule with controlled tests before production
+
+### 🛠️ Tools
+`Splunk` · `IBM QRadar` · `Sysmon` · `Windows Event Logs` · `Python` · `GitHub Actions` · `AWS` · `MITRE ATT&CK`
+
+### 📌 Featured project
+**[millisec-detection-rules](https://github.com/cybr2026-project/millisec-detection-rules)** — 15 Splunk + 10 QRadar detection rules, deployed via REST API with GitHub Actions.
